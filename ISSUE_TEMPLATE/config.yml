@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Order a project (bot, website, plugin, logo, graphics)
+    url: https://discord.gg/7Utv6CnY8q
+    about: Open a ticket on our Discord server — the first quote is always free.
+  - name: Help with something we delivered
+    url: https://discord.gg/7Utv6CnY8q
+    about: Write in your order ticket on Discord, or email support@brinkstudios.it.
+  - name: Service status
+    url: https://status.brinkstudios.it
+    about: Check if the website, the bot or the API are down.

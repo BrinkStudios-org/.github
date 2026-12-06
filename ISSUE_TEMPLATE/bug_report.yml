@@ -1,0 +1,36 @@
+name: Bug report
+description: Something in this repository doesn't work as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! For security problems email **support@brinkstudios.it** instead of opening an issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce it
+      placeholder: |
+        1. Go to …
+        2. Click …
+        3. See the error
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Where
+      description: Browser, Node.js version, Minecraft/Paper version, Discord client… whatever applies.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove tokens, passwords and personal data before pasting.
+      render: shell
