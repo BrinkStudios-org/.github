@@ -1,0 +1,7 @@
+{
+  "name": "BrinkStudios · Node.js CI",
+  "description": "Installs the project, checks every .js file for syntax errors and runs the tests. For Discord bots, websites and other Node.js projects.",
+  "iconName": "octicon check-circle",
+  "categories": ["JavaScript", "Continuous integration"],
+  "filePatterns": ["package.json$"]
+}

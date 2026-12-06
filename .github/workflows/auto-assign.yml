@@ -1,0 +1,27 @@
+name: Auto-assign
+
+# New issues and pull requests are assigned to the studio owner, so nothing is left without someone in charge.
+on:
+  issues:
+    types: [opened]
+  pull_request_target:   # runs with the base repo's token; the PR's code is never checked out here
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  assign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const number = context.payload.issue?.number ?? context.payload.pull_request?.number;
+            await github.rest.issues.addAssignees({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: number,
+              assignees: ['ImApon877'],
+            });
