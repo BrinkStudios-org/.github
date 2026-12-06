@@ -29,6 +29,9 @@
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Rules for every BrinkStudios space |
 | [`SECURITY.md`](SECURITY.md) | How to report a security problem privately |
 | [`SUPPORT.md`](SUPPORT.md) | Where to go for orders, help and status |
+| [`workflow-templates/`](workflow-templates) | Ready-made GitHub Actions (Node.js CI, auto-assign) offered to every new repository in the *Actions* tab |
+| [`.github/workflows/`](.github/workflows) | This repository's own checks: CI on every change, auto-assign of new issues and pull requests |
+| [`scripts/check.py`](scripts/check.py) | What the CI checks: valid issue forms, working links, images under 5 MB |
 
 > Looking to **order a project**? Don't open an issue here — join our [Discord](https://discord.gg/7Utv6CnY8q) and open a ticket. The first quote is always free.
 

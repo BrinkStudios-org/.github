@@ -1,0 +1,6 @@
+{
+  "name": "BrinkStudios · Auto-assign",
+  "description": "Assigns every new issue and pull request to the studio owner.",
+  "iconName": "octicon person",
+  "categories": ["Automation"]
+}
